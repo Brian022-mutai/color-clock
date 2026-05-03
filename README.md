@@ -49,4 +49,4 @@ React Hooks: Using useState to track time and useEffect to manage a setInterval 
 
 Formatting: Using format() strings (like 'pp' and 'PPPP') to transform raw JS Dates into user-friendly text.
 
-Cleanup: Ensuring timers are cleared when the component unmounts to prevent memory leaks.
+Cleanup: Ensuring timers are cleared when the component unmounts to prevent memory leaks.# color-clock
